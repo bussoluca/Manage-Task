@@ -1,0 +1,19 @@
+{
+  "name": "Task & Attività",
+  "short_name": "Tasks",
+  "description": "Gestione task personali con AI integrata",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#eef1f7",
+  "theme_color": "#3a7afe",
+  "lang": "it",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
